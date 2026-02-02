@@ -1,0 +1,45 @@
+##################################
+# Terraform
+##################################
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+
+# Keep provider lock file (recommended)
+! .terraform.lock.hcl
+
+##################################
+# Terraform CLI config
+##################################
+.terraformrc
+terraform.rc
+
+##################################
+# Sensitive files
+##################################
+*.pem
+*.key
+*.crt
+
+##################################
+# Logs
+##################################
+*.log
+
+##################################
+# OS / IDE
+##################################
+# Windows
+*.exe
+*.msi
+*.lnk
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
